@@ -4,6 +4,8 @@ A small server rack I built over winter break to learn Linux, networking, contai
 
 **Status:** in progress (started December 2026). I built it by following a step by step guide, and the code here is adapted from that guide.
 
+<img src="rack.jpg" alt="The rack: small console screen, network switch, patch panel, two mini PCs, Arduino with the temperature sensor, and a touchscreen showing the status page" width="420">
+
 ## What it does
 
 ```
